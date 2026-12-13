@@ -32,6 +32,7 @@
     <module>behavioral/chain-of-responsibility</module>
     <module>structural/decorator</module>
     <module>structural/proxy</module>
+    <module>structural/adapter</module>
   </modules>
 
   <build>
