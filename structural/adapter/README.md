@@ -1,6 +1,7 @@
 # Adapter
 
-**Structural** · Episode 7 · [Blog post](https://codevx.dev/post/adapter-pattern-in-java)
+**Structural** · Episode 7 · [Video](https://youtube.com/shorts/Cq3T7n0_M3k) ·
+[Blog post](https://codevx.dev/post/adapter-pattern-in-java)
 
 > Wrap a class in one that implements the interface your code expects, and translate every call on the way in and
 > on the way out.

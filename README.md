@@ -35,7 +35,7 @@ Every pattern here:
 | 4   | [Chain of Responsibility](behavioral/chain-of-responsibility) | Behavioral | Observer, Decorator | ✓ | [Watch](https://youtube.com/shorts/NVseSXuwiDA) | [Read](https://codevx.dev/post/chain-of-responsibility-pattern-in-java) |
 | 5   | [Decorator](structural/decorator)       | Structural | Chain, Proxy            | ✓    | [Watch](https://youtube.com/shorts/RdtUKvyH8i8) | [Read](https://codevx.dev/post/decorator-pattern-in-java)   |
 | 6   | [Proxy](structural/proxy)               | Structural | Decorator, Adapter      | ✓    | [Watch](https://youtube.com/shorts/V4Af8c32bY0) | [Read](https://codevx.dev/post/proxy-pattern-in-java)       |
-| 7   | [Adapter](structural/adapter)           | Structural | Proxy, Facade, Bridge   | ✓    |                                                | [Read](https://codevx.dev/post/adapter-pattern-in-java)     |
+| 7   | [Adapter](structural/adapter)           | Structural | Proxy, Facade, Bridge   | ✓    | [Watch](https://youtube.com/shorts/Cq3T7n0_M3k) | [Read](https://codevx.dev/post/adapter-pattern-in-java)     |
 | 8   | Facade                                  | Structural | Adapter, Mediator       |      |                                                |                                                             |
 | 9   | Mediator                                | Behavioral | Facade, Observer        |      |                                                |                                                             |
 | 10  | Singleton                               | Creational | Factory Method, Flyweight |    |                                                |                                                             |
