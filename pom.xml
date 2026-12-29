@@ -33,6 +33,7 @@
     <module>structural/decorator</module>
     <module>structural/proxy</module>
     <module>structural/adapter</module>
+    <module>structural/facade</module>
   </modules>
 
   <build>

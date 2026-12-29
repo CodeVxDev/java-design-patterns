@@ -33,6 +33,7 @@ LLD questions don't name the pattern. These are the phrases in a requirement tha
 | "Validate in order; any check can reject"                             | Chain of Responsibility |
 | "Add logging / caching / retries to an existing client"               | Decorator or Proxy  |
 | "Integrate a third-party SDK whose API doesn't match ours"            | Adapter             |
+| "Web, mobile and admin all do these five steps", "one call to place it" | Facade              |
 | "Undo / redo", "queue the request", "retry later"                     | Command (or Memento) |
 | "Folders inside folders", "a menu with submenus"                      | Composite           |
 | "Many kinds of X, each sent over many channels"                       | Bridge              |
