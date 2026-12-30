@@ -36,7 +36,7 @@ Every pattern here:
 | 5   | [Decorator](structural/decorator)       | Structural | Chain, Proxy            | ✓    | [Watch](https://youtube.com/shorts/RdtUKvyH8i8) | [Read](https://codevx.dev/post/decorator-pattern-in-java)   |
 | 6   | [Proxy](structural/proxy)               | Structural | Decorator, Adapter      | ✓    | [Watch](https://youtube.com/shorts/V4Af8c32bY0) | [Read](https://codevx.dev/post/proxy-pattern-in-java)       |
 | 7   | [Adapter](structural/adapter)           | Structural | Proxy, Facade, Bridge   | ✓    | [Watch](https://youtube.com/shorts/Cq3T7n0_M3k) | [Read](https://codevx.dev/post/adapter-pattern-in-java)     |
-| 8   | [Facade](structural/facade)             | Structural | Adapter, Mediator       | ✓    |                                                | [Read](https://codevx.dev/post/facade-pattern-in-java)      |
+| 8   | [Facade](structural/facade)             | Structural | Adapter, Mediator       | ✓    |  [Watch](https://youtube.com/shorts/k1XiWn0YA_Q) | [Read](https://codevx.dev/post/facade-pattern-in-java)      |
 | 9   | Mediator                                | Behavioral | Facade, Observer        |      |                                                |                                                             |
 | 10  | Singleton                               | Creational | Factory Method, Flyweight |    |                                                |                                                             |
 | 11  | Factory Method                          | Creational | Singleton, Abstract Factory |  |                                                |                                                             |
