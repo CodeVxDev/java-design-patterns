@@ -9,7 +9,7 @@
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
-    <version>4.1.2</version>
+    <version>4.2.1</version>
     <relativePath/>
   </parent>
 
@@ -34,6 +34,8 @@
     <module>structural/proxy</module>
     <module>structural/adapter</module>
     <module>structural/facade</module>
+    <!-- Not one pattern: where Spring Boot itself uses them, with one request through all of it. -->
+    <module>spring-boot</module>
   </modules>
 
   <build>
