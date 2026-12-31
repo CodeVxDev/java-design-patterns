@@ -23,7 +23,8 @@ Every pattern here:
 3. A pattern's README, then its `PitfallsTest`.
 4. [Answering a pattern question](docs/answering-in-interviews.md): how to structure the answer, and the cues that
    point to each pattern in an LLD round.
-5. [Where they live in Spring and the JDK](docs/in-spring-and-jdk.md): the real-world examples to name.
+5. [Where they live in Spring and the JDK](docs/in-spring-and-jdk.md): the real-world examples to name. Most of the
+   Spring ones run as tests in [`spring-boot/`](spring-boot).
 
 ## The patterns
 
@@ -56,6 +57,9 @@ Every pattern here:
 The order follows the video series, where each episode ends on an interview trap the next one answers. The
 [cheat sheet](docs/cheat-sheet.md) already covers all 23; the code arrives with each episode.
 
+[`spring-boot/`](spring-boot) isn't one pattern. It shows where Spring Boot itself uses them, starting with five in a
+single request ([Read](https://codevx.dev/post/design-patterns-in-spring-boot)).
+
 ## Run it
 
 You need **JDK 25**. Nothing else: the Maven wrapper downloads Maven on first use.
@@ -64,6 +68,7 @@ You need **JDK 25**. Nothing else: the Maven wrapper downloads Maven on first us
 ./mvnw test                                   # every pattern's tests
 ./mvnw -pl behavioral/observer test           # one pattern
 ./mvnw -pl behavioral/observer spring-boot:run   # one pattern's Spring demo
+./mvnw -pl spring-boot spring-boot:run        # one request through Spring Boot, and its five patterns
 ```
 
 The plain versions need no build at all. From a pattern's folder:

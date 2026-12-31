@@ -1,7 +1,8 @@
 # Where the patterns live in Spring and the JDK
 
 "Where have you used it?" is the follow-up to every pattern question. Name the real code below rather than a
-textbook example. A dash means there is no common example worth naming.
+textbook example. A dash means there is no common example worth naming. Most of the Spring examples are tests you can
+run, in [`spring-boot/`](../spring-boot).
 
 | Pattern                 | JDK                                                                    | Spring and its ecosystem                                                              |
 | ----------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -18,8 +19,8 @@ textbook example. A dash means there is no common example worth naming.
 | Factory Method          | `Calendar.getInstance()`, `List.of`, `NumberFormat.getInstance()`      | `@Bean` methods, `FactoryBean`                                                        |
 | Abstract Factory        | `DocumentBuilderFactory`, JDBC `Connection`                            | `@Profile`-specific `@Configuration` classes                                          |
 | Builder                 | `StringBuilder`, `HttpRequest.newBuilder()`, `Stream.builder()`        | `UriComponentsBuilder`, `RestClient.builder()`; Lombok `@Builder`                     |
-| Prototype               | `clone()`, copy constructors                                           | Lombok `toBuilder` and `@With`. (Spring's *prototype scope* creates a new bean per lookup; it doesn't copy one, despite the name.) |
-| Memento                 | JDBC `Savepoint`                                                       | —                                                                                     |
+| Prototype               | `clone()`, copy constructors                                           | `RestClient.mutate()`; Lombok `toBuilder` and `@With`. (Spring's *prototype scope* creates a new bean per lookup; it doesn't copy one, despite the name.) |
+| Memento                 | JDBC `Savepoint`                                                       | `Propagation.NESTED`, which goes back to a savepoint when the inner part fails        |
 | Command                 | `Runnable`, `Callable` with `ExecutorService`                          | `@Scheduled` tasks, job queues                                                        |
 | Template Method         | `AbstractList`, `InputStream.read(byte[])` built on `read()`          | `OncePerRequestFilter.doFilterInternal`; `HttpServlet.service` → `doGet`              |
 | Iterator                | `Iterator`, `Spliterator`, for-each, `ResultSet`                       | Spring Data `Page` / `Slice`, `Stream` query results                                  |
@@ -27,4 +28,4 @@ textbook example. A dash means there is no common example worth naming.
 | Visitor                 | `Files.walkFileTree` with `FileVisitor`, `javax.lang.model` visitors  | `BeanDefinitionVisitor`; ASM's `ClassVisitor` (repackaged inside Spring)              |
 | Interpreter             | `java.util.regex.Pattern`                                              | SpEL; Spring Data's derived queries (`findByNameAndCity` parsed into a query tree)    |
 | Flyweight               | `Integer.valueOf` cache (-128 to 127), `Boolean.valueOf`, the String pool | —                                                                                   |
-| Bridge                  | JDBC: `DriverManager` and the API on one side, drivers on the other    | —                                                                                     |
+| Bridge                  | JDBC: `DriverManager` and the API on one side, drivers on the other    | The same bridge: Spring Boot picks the driver from the JDBC URL                       |
